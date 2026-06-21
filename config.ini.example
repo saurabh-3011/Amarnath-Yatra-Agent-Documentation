@@ -1,0 +1,101 @@
+# CONFIGURATION TEMPLATE - Replace with your actual credentials
+# This file shows the configuration structure
+# Copy to config.ini and fill in your credentials
+# NEVER commit config.ini to any public repository!
+
+[email]
+# SMTP server configuration for Gmail
+smtp_server = smtp.gmail.com
+smtp_port = 587
+
+# Your Gmail email address (sender)
+# Get from: https://accounts.google.com
+sender_email = your_email@gmail.com
+
+# Set to false for Gmail (requires authentication)
+no_auth = false
+
+# Gmail App Password (NOT your regular password!)
+# Get from: https://myaccount.google.com/apppasswords
+# Steps: 
+#   1. Enable 2-Factor Authentication
+#   2. Go to App Passwords
+#   3. Select Mail and Windows Computer
+#   4. Copy the 16-character password
+sender_password = PASTE_YOUR_APP_PASSWORD_HERE
+
+# Primary recipient email address
+recipient_email = recipient1@gmail.com
+
+# Additional recipient email address (optional)
+recipient_email2 = recipient2@gmail.com
+
+# Email subject line
+subject = Amarnath Yatra Registration Portal is OPEN!
+
+[twilio]
+# Twilio Account SID
+# Get from: https://console.twilio.com/
+account_sid = AC_YOUR_ACCOUNT_SID_HERE
+
+# Twilio Auth Token
+# Get from: https://console.twilio.com/ → Account → Auth Token
+auth_token = YOUR_AUTH_TOKEN_HERE
+
+# Twilio WhatsApp sender number
+# Format: whatsapp:+14155238886 (this is Twilio's default test number)
+whatsapp_from = whatsapp:+14155238886
+
+# Recipient WhatsApp number
+# Format: whatsapp:+COUNTRY_CODE_PHONE_NUMBER
+# Example: whatsapp:+919823409300
+whatsapp_to = whatsapp:+YOUR_COUNTRY_CODE_PHONE_NUMBER
+
+# Additional WhatsApp recipient (optional)
+# Format: whatsapp:+COUNTRY_CODE_PHONE_NUMBER
+whatsapp_to2 = whatsapp:+OPTIONAL_SECOND_NUMBER
+
+[polling]
+# Polling interval in seconds
+# Recommended: 30 seconds (balances responsiveness vs server load)
+# Minimum: 10 seconds (to avoid rate limiting)
+interval_seconds = 30
+
+# Maximum number of retries
+# Set to 0 for unlimited (runs until manually stopped or error)
+# Set to positive number to stop after N attempts
+max_retries = 0
+
+[network]
+# Corporate proxy for HTTP requests (optional)
+# Format: http://proxy.company.com:8080
+# Leave empty if not using proxy
+http_proxy = 
+
+# Corporate proxy for HTTPS requests (optional)
+# Format: http://proxy.company.com:8080
+# Leave empty if not using proxy
+https_proxy = 
+
+# Username for proxy authentication (optional)
+# Leave empty if proxy doesn't require authentication
+proxy_user = 
+
+# Page load timeout in seconds
+# Increase if you have slow internet
+page_load_timeout = 30
+
+[teams]
+# Microsoft Teams integration via email forwarding
+# This is optional - only configure if you use Teams
+
+# Teams channel email address (if using Teams)
+# Set up Outlook rule to forward matching emails to Teams channel
+# Leave empty if not using Teams
+channel_email = 
+
+# To set up Teams forwarding:
+# 1. Go to Outlook: https://outlook.office.com
+# 2. Settings → Mail → Rules
+# 3. Create rule: If Subject contains "Amarnath Yatra..."
+# 4. Forward to: your-teams-channel@company.onmicrosoft.com

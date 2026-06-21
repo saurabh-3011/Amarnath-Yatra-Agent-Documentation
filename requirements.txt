@@ -1,0 +1,20 @@
+# Amarnath Yatra Registration Agent - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Web HTTP client with session support
+requests==2.31.0
+
+# Twilio SDK for WhatsApp/SMS notifications  
+twilio==8.10.0
+
+# Python built-ins used (no additional packages needed):
+# - configparser (INI file parsing)
+# - smtplib (Email via SMTP)
+# - logging (Structured logging)
+# - re (Regular expressions)
+# - ssl (HTTPS support)
+# - email.mime (Email formatting)
+# - pathlib (File path handling)
+# - datetime (Date/time operations)
+# - time (Sleep/delays)
+# - sys (Exit codes)
