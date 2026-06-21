@@ -3,9 +3,9 @@
 **Note:** This is the PUBLIC documentation repository. The actual source code is in a private repository.
 
 For **complete setup with source code**, contact the author at:
-- 📧 Email
-- 💼 LinkedIn  
-- 🐙 GitHub
+- 📧 saurabh3011@gmail.com
+- 💼 https://www.linkedin.com/in/saurabh-srivastava-b7456516/  
+- 🐙 https://github.com/saurabh-3011
 
 ---
 
@@ -32,7 +32,7 @@ You'll need:
 
 2. **Clone private repository:**
    ```bash
-   git clone https://github.com/YOUR_USERNAME/Amarnath-Yatra-Agent.git
+   git clone https://github.com/saurabh-3011/Amarnath-Yatra-Agent.git
    cd Amarnath-Yatra-Agent
    ```
 

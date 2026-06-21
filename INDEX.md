@@ -71,10 +71,9 @@ The **production source code** is maintained in a **private repository** to:
 - Enterprise customization
 
 ### Contact:
-- 📧 **Email:** [your.email@example.com]
-- 💼 **LinkedIn:** [Your LinkedIn Profile]
-- 🐙 **GitHub:** [Your GitHub Profile]
-
+- 📧 **Email:** saurabh3011@gmail.com  
+- 💼 **LinkedIn:** https://www.linkedin.com/in/saurabh-srivastava-b7456516/  
+- 🐙 **GitHub:** https://github.com/saurabh-3011
 ---
 
 ## 🎯 Project Overview
